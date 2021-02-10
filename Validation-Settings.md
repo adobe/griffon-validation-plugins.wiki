@@ -22,4 +22,42 @@ Validations can be configured to have a severity level of `error`, `warn`, or `o
 
 ### Arguments
 
-Enter a semicolon delimited list of arguments. The function will be executed for each item. It is up to the function to parse this value.
+Enter a semicolon delimited list of arguments. The function will be executed for each item. It is up to the validation function to parse each value.
+
+#### Example
+
+**Function**
+```
+function (events, params) {
+  let args;
+  try {
+    args = JSON.parse(params);
+    const { count, type } = args;
+    const matched = events.filter(event => event.payload.ACPExtensionEventType === type);
+    const uuids = matched.map(event => event.uuid);
+    if (matched.length >= count) {
+      return {
+        events: uuids,
+        message: \`The number of events with type ${type} was found ${count} or more times\`,
+        result: 'matched'
+      }
+    }
+
+    return {
+      events: uuids,
+      message: \`The number of events with type ${type} was found less than ${count} times\`,
+      result: 'matched'
+    }
+  } catch (e) {
+    console.log(e);
+    return {
+      events: [],
+      message: 'There was a problem executing this validation.',
+      result: 'unknown'
+    }
+  }
+}
+```
+
+**Arguments**
+`{"count":5,"type":"com.adobe.eventtype.generic.track"};{"count":5,"type":"com.adobe.eventtype.lifecycle"}`
