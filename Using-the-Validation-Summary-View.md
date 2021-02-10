@@ -8,6 +8,8 @@ You may use the Validation Summary feature to quickly and easily manage JavaScri
 
 When the view is loaded, it provides a panel on the left that contains a categorized list of validation results and a panel on the right to create and edit JavaScript validation functions.
 
+![](https://github.com/adobe/griffon-validation-plugins/blob/master/.github/assets/screen-shot-2021-02-08-at-2.49.28-pm.png)
+
 ## Writing a Validation Function
 
 This feature allows you to create, edit, or delete validation functions for your Project Griffon sessions. 
@@ -16,6 +18,8 @@ This feature allows you to create, edit, or delete validation functions for your
 2. Enter a **name** to identify the validation, then provide a **category** and a **description**.
 3. Edit the code in the editor to validate the events for your Project Griffon session.
 4. Click **Test** to preview the results of the function in the left panel.
+
+![](https://github.com/adobe/griffon-validation-plugins/blob/master/.github/assets/screen-shot-2021-02-08-at-2.57.24-pm.png)
 
 After you have tested your function, you can click **Upload** to save your validation.
 
