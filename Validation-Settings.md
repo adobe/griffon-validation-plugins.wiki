@@ -61,3 +61,5 @@ function (events, params) {
 
 **Arguments**
 `{"count":5,"type":"com.adobe.eventtype.generic.track"};{"count":5,"type":"com.adobe.eventtype.lifecycle"}`
+
+![](https://github.com/adobe/griffon-validation-plugins/blob/master/.github/assets/screen-shot-2021-02-10-at-3.13.53-pm.png)
