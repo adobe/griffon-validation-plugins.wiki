@@ -20,5 +20,5 @@ You can get a good sense of what events look like by viewing events in the **Raw
 _Where do the validation results go?_  
 The Project Griffon UI will load validations into an iFrame and collect the results for each function. The results are then published to all views via the [receiveValidation API](https://github.com/adobe/griffon-plugin-bridge#receivevalidation). This is how the **Validation Summary** view collects and displays the results of validations. Each view can implement the API and choose to display validation results relevant to its context.
 
-_Can I turn off validations?_
+_Can I turn off validations?_  
 Yes. See [Validation Settings](https://github.com/adobe/griffon-validation-plugins/wiki/Validation-Settings).
