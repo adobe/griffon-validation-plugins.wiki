@@ -15,11 +15,11 @@ function validateEvents(events) {
 }
 ```
 
-_It is recommended you start in the [Validation Summary](https://github.com/adobe/griffon-validation-plugins/wiki/Using-the-Validation-Summary-View). There you can test your function with events from a session and debug and troubleshoot by logging to your browser's developer console_
+_It is recommended you start in the [Validation Summary](https://github.com/adobe/griffon-validation-plugins/wiki/Using-the-Validation-Summary-View). There you can test your function with events from a session and debug and troubleshoot by logging to your browser's developer console._
 
 ### Optional Arguments
 
-In addition to events, validations can receive an optional argument that can be configured in the Project Griffon UI [Validation Settings](https://github.com/adobe/griffon-validation-plugins/wiki/Validation-Settings#arguments)
+In addition to events, validations can receive an optional argument that can be configured in the Project Griffon UI [Validation Settings](https://github.com/adobe/griffon-validation-plugins/wiki/Validation-Settings#arguments).
 
 ### Returning Validation Results
 
