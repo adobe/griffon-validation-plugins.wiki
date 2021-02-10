@@ -29,7 +29,11 @@ A validation function is expected to return an object that contains the followin
 
 ## Global Tools and Libraries
 
-To assist you in writing validators, a number of global tools and libraries are available to help select, filter, and match your events.
+To assist you in writing validators, a number of global tools and libraries are available to help select, filter, and match events.
+
+Currently this includes [JOI](https://joi.dev/api/) and the Project Griffon Toolkit. In the future, assertion helper functions and other libraries will be added!
+
+The global tools and libraries can be found under the global `griffon` variable.
 
 ### Project Griffon Toolkit
 
