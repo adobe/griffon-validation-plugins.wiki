@@ -2,7 +2,7 @@ A Project Griffon Validation Plugin is a single JavaScript function with the int
 
 ## Getting Started
 
-Validation functions will be called with an array of Project Griffon events. These events may be a subset of all the events in a session. In order to write a validation it will help to get familiar with the Project Griffon [Event Definition](https://github.com/adobe/griffon-validation-plugins/wiki/Event-Definitions#event-definition) and the data your client sends in the payload.
+Validation functions will be passed an array of Project Griffon events. These events may be a subset of all the events in a session. In order to write a validation it will help to get familiar with the Project Griffon [Event Definition](https://github.com/adobe/griffon-validation-plugins/wiki/Event-Definitions#event-definition) and the data your client sends in the payload.
 
 ```
 function validateEvents(events) {
