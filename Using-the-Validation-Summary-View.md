@@ -17,5 +17,20 @@ This feature allows you to create, edit, or delete validation functions for your
 3. Edit the code in the editor to validate the events for your Project Griffon session.
 4. Click **Test** to preview the results of the function in the left panel.
 
-After you have tested your function, you can click **Upload** to save your validation. 
+After you have tested your function, you can click **Upload** to save your validation.
 
+### Returning Validation Results
+
+To execute the function in the code editor, click **Test**. The function is expected to return an object that contains the following:
+
+| Key | Type | Description |
+| :--- | :--- | :--- |
+| `message` | String | The validation message to display in the summary results. |
+| `events` | Array | An array of event uuids to be reported as matched or not matched. |
+| `result` | 'matched'|'not matched'|'unknown' | This is the validation result and is expected to be one of the enumerated strings. |
+
+## Troubleshooting
+
+If an error occurs in the JavaScript code editor, an `ERROR` status is displayed, and the reason for the error is output to the browser's developer console.
+
+Additionally, you can also reach out to our team on our Slack Channel at [https://projectgriffon.slack.com/](https://projectgriffon.slack.com/)
