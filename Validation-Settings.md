@@ -38,14 +38,14 @@ function (events, params) {
     if (matched.length >= count) {
       return {
         events: uuids,
-        message: \`The number of events with type ${type} was found ${count} or more times\`,
+        message: `The number of events with type ${type} was found ${count} or more times`,
         result: 'matched'
       }
     }
 
     return {
       events: uuids,
-      message: \`The number of events with type ${type} was found less than ${count} times\`,
+      message: `The number of events with type ${type} was found less than ${count} times`,
       result: 'matched'
     }
   } catch (e) {
