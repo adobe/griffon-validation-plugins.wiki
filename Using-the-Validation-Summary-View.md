@@ -23,6 +23,14 @@ This feature allows you to create, edit, or delete validation functions for your
 
 After you have tested your function, you can click **Upload** to save your validation.
 
+## Viewing Results
+
+The left panel displays the results of all enabled validations, including the tested function in the right panel.
+
+When a validation result is `unknown` or `not matched` and the `events` array has one or more `uuids`, the left panel will render a link with the count of events that are not matched. Clicking on the link will render a popover that contains a list of views. Selecting one of the views will navigate you to that view and will select those events not matched.
+
+![](https://github.com/adobe/griffon-validation-plugins/blob/master/.github/assets/screen-shot-2021-02-11-at-10.15.06-am.png)
+
 ## Troubleshooting
 
 If an error occurs in the JavaScript code editor, an `ERROR` status is displayed, and the reason for the error is output to the browser's developer console.
