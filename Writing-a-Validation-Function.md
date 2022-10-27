@@ -15,7 +15,7 @@ function validateEvents(events) {
 }
 ```
 
-_It is recommended you start in the [Validation Summary](https://github.com/adobe/griffon-validation-plugins/wiki/Using-the-Validation-Summary-View). There you can test your function with events from a session and debug and troubleshoot by logging to your browser's developer console._
+_It is recommended you start in the [Validation Editor](https://github.com/adobe/griffon-validation-plugins/wiki/Using-the-Validation-Editor). There you can test your function with events from a session and debug and troubleshoot by logging to your browser's developer console._
 
 ### Optional Arguments
 
