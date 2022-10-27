@@ -2,7 +2,7 @@
 
 ## Overview
 
-You may use the Validation Editor to create and manage your validations for a Project Griffon session. Each validation uses a function that receives the events in a Project Griffon session. You can write functions to validate your client configuration, event conditions, tests and use cases.
+Use the Validation Editor to create and manage your validations for a Project Griffon session. Each validation uses a function that receives the events in a Project Griffon session. You can write functions to validate your client configuration, event conditions, tests and use cases.
 
 ![Screen-Shot-Validation-Editor-Default](https://user-images.githubusercontent.com/6597105/198340881-9c823777-5eea-4c53-b20b-862984f344f4.png)
 
