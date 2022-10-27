@@ -30,6 +30,12 @@ When a validation function returns a result object that contains one or more `uu
 
 ![Screen-Shot-Validation-Editor-Results-Green](https://user-images.githubusercontent.com/6597105/198384601-9d5b5f14-340b-4129-976a-aa081d6b4fe8.png)
 
+### Publish
+
+You can save your validation by clicking the publish button. The publish button will be enabled once the form fields for name, description, and category have been filled and the function in the editor does not have any errors and can return a result object.
+
+Your validation will then be displayed in the Validation Summary view.
+
 ## Tools Panel
 
 The right panel is a new feature coming soon to the Validation Editor view and contains tools to help make it easier to write a validation function. The tools panel is rendered once an event is selected. An event can be selected in the timeline or in another plugin view.
