@@ -64,6 +64,16 @@ The final step is returning the results of the test. When this button is active,
 
 Clicking the "Insert Code into Editor" button will add code that decides what message to display based on whether the test above passed or failed.
 
+#### Demo
+
+Below is a video that demonstrates how the code builder tools could be used to test whether all Analytics events match against a custom context data value. 
 
 https://user-images.githubusercontent.com/6597105/198395827-b87f73e4-3b03-4f84-a466-20556748166a.mov
 
+### Selected Event Data
+
+This shows the selected event data in JSON format
+
+### Selected Event Schema
+
+This shows the JSON schema matched for the selected event. The schema contains metadata about the event and are defined in the [Project Griffon Toolkit](https://github.com/adobe/griffon-toolkit).
