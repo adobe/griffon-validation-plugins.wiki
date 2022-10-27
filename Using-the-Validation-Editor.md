@@ -19,6 +19,10 @@ Building a validation function consists of three steps:
 
 More info on how to write a validation function can be found on the [Writing a Validation Function Page](https://github.com/adobe/griffon-validation-plugins/wiki/Writing-a-Validation-Function).
 
+#### Debugging Tips
+
+You can add `console.log()` in your function to print items to the developer console. Alternatively you could use the `message` property of the [result object](https://github.com/adobe/griffon-validation-plugins/wiki/Writing-a-Validation-Function#returning-validation-results) to debug messages to the results panel.
+
 ### Viewing Results
 
 The validation function will automatically be tested after any text changes in the code editor. The results of the function will be displayed in the results section just below the editor. If an error occurs from the function written in the code editor, an error status is displayed along with the reason.
