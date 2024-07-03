@@ -2,7 +2,7 @@
 
 ## Overview
 
-Use the Validation Editor to create and manage your validations for a Project Griffon session. Each validation uses a function that receives the events in a Project Griffon session. You can write functions to validate your client configuration, event conditions, tests and use cases.
+Use the Validation Editor to create and manage your validations for an Assurance session. Each validation uses a function that receives the events in an Assurance session. You can write functions to validate your client configuration, event conditions, tests and use cases.
 
 ![Screen-Shot-Validation-Editor-Default](https://user-images.githubusercontent.com/6597105/198340881-9c823777-5eea-4c53-b20b-862984f344f4.png)
 
@@ -48,7 +48,7 @@ The right panel is a new feature coming soon to the Validation Editor view and c
 
 ### Build Code
 
-The Build Code tab aims to assist writing validation function code, as well as illustrate how the [Project Griffon Toolkit](https://github.com/adobe/griffon-toolkit) can be used to make finding and testing events easier. This tool can be used to write an entire validation function or just as a helper for completing any of the three steps to writing a validation function.
+The Build Code tab aims to assist writing validation function code, as well as illustrate how the [Assurance Toolkit](https://github.com/adobe/griffon-toolkit) can be used to make finding and testing events easier. This tool can be used to write an entire validation function or just as a helper for completing any of the three steps to writing a validation function.
 
 Within the top of the Build Code tab are three action buttons that correspond to the three steps of writing a validation function.
 
@@ -86,4 +86,4 @@ This shows the selected event data in JSON format
 
 ### Selected Event Schema
 
-This shows the JSON schema matched for the selected event. The schema contains metadata about the event and are defined in the [Project Griffon Toolkit](https://github.com/adobe/griffon-toolkit).
+This shows the JSON schema matched for the selected event. The schema contains metadata about the event and are defined in the [Assurance Toolkit](https://github.com/adobe/griffon-toolkit).
