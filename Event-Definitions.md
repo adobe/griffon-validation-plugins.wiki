@@ -3,7 +3,7 @@
 | Key | Type | Description |
 | :--- | :--- | :--- |
 | `uuid` | String | Universally unique identifier for the event. |
-| `timestamp` | Number | Timestamp from the client when the event was sent to Project Griffon. |
+| `timestamp` | Number | Timestamp from the client when the event was sent to Assurance. |
 | `eventNumber` | Number | Used to order when the event was sent. This key is useful when events have the same timestamp. |
 | `vendor` | String | Vendor identification string in the reverse domain name format \(for example, `com.adobe.griffon`\). |
 | `type` | String | Used to denote the type of event. |
