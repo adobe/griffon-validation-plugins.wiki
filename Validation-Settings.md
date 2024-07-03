@@ -1,8 +1,8 @@
-The Project Griffon UI provides an interface to configure settings for each validation.
+The Assurance UI provides an interface to configure settings for each validation.
 
 ## Getting Started
 
-1. Create or open a Project Griffon Session.
+1. Create or open an Assurance Session.
 2. Click the **Settings** button in the upper right section.
 3. Select **Manage Validations** in the left sidebar of the new window.
 
